@@ -30,7 +30,7 @@
                             <div class="input-group">
                                 <input type="text" class="form-control" placeholder="Search ...">
                                 <div class="input-group-append">
-                                    <button class="btn btn-primary" type="button">
+                     <button class="btn btn-primary" type="button">
                                         <i class="ri-search-line"></i>
                                     </button>
                                 </div>
